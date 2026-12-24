@@ -79,6 +79,9 @@ void createBlacklistedSymbols(void);
         for (NSUInteger i = 0; i < localRange.length; i++) {
             MKSectionSymbol *symbol = [symbolTable.symbols objectAtIndex: localRange.location+i];
             NSString *name = symbol.name.value.string;
+            if (name == nil) {
+                continue; // some debug symbols have no name
+            }
 
             DLObjectiveCSymbolsResults objCResult = [_objCSymbols addObjectiveCSymbol:name];
             if (objCResult != OBJC_SYMBOLS_NOT_VALID) {
