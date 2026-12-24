@@ -79,6 +79,9 @@ void createBlacklistedSymbols(void);
         for (NSUInteger i = 0; i < localRange.length; i++) {
             MKSectionSymbol *symbol = [symbolTable.symbols objectAtIndex: localRange.location+i];
             NSString *name = symbol.name.value.string;
+            if (name == nil) {
+                continue; // some debug symbols have no name
+            }
 
             DLObjectiveCSymbolsResults objCResult = [_objCSymbols addObjectiveCSymbol:name];
             if (objCResult != OBJC_SYMBOLS_NOT_VALID) {
@@ -131,6 +134,14 @@ void createBlacklistedSymbols(void);
         for (NSUInteger i = 0; i < undefinedSymbols.length; i++) {
             MKSectionSymbol *symbol = [symbolTable.symbols objectAtIndex: undefinedSymbols.location+i];
             NSString *name = symbol.name.value.string;
+            
+            // The file names no library for a symbol that is looked up dynamically.
+            if ([symbol isKindOfClass:[MKUndefinedSymbol class]]) {
+                NSString *library = ((MKUndefinedSymbol*)(id)symbol).sourceLibrary.name.lastPathComponent;
+                if (library != nil) {
+                    name = [name stringByAppendingFormat:@" (from %@)", library];
+                }
+            }
             
             [_undefinedSymbols addObject:name];
         }
