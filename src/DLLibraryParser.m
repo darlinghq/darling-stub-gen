@@ -132,6 +132,14 @@ void createBlacklistedSymbols(void);
             MKSectionSymbol *symbol = [symbolTable.symbols objectAtIndex: undefinedSymbols.location+i];
             NSString *name = symbol.name.value.string;
             
+            // Like nm -m. The library is not known for a symbol that is looked up dynamically.
+            if ([symbol isKindOfClass:[MKUndefinedSymbol class]]) {
+                NSString *library = ((MKUndefinedSymbol*)(id)symbol).sourceLibrary.name.lastPathComponent;
+                if (library != nil) {
+                    name = [name stringByAppendingFormat:@" (from %@)", library];
+                }
+            }
+            
             [_undefinedSymbols addObject:name];
         }
     }

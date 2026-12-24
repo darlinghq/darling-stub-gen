@@ -18,6 +18,7 @@
 		E970D28B29185A5D0082AD77 /* ObjectiveCSymbolTest.m in Sources */ = {isa = PBXBuildFile; fileRef = E970D28A29185A5D0082AD77 /* ObjectiveCSymbolTest.m */; };
 		E970D29F291C1CEB0082AD77 /* DLObjCStubBuilder.m in Sources */ = {isa = PBXBuildFile; fileRef = E970D29E291C1CEB0082AD77 /* DLObjCStubBuilder.m */; };
 		E976C61028E11CBE00C972AF /* SwiftSymbolTest.m in Sources */ = {isa = PBXBuildFile; fileRef = E976C5FE28E1197100C972AF /* SwiftSymbolTest.m */; };
+		E9A3C4F22AF0000100D2F583 /* LibraryParserTest.m in Sources */ = {isa = PBXBuildFile; fileRef = E9A3C4F12AF0000100D2F583 /* LibraryParserTest.m */; };
 		E9A3C4C32960FD5B00D2F583 /* NSMutableDictionary+AutoInsertEntry.m in Sources */ = {isa = PBXBuildFile; fileRef = E970D282291853280082AD77 /* NSMutableDictionary+AutoInsertEntry.m */; };
 		E9A3C4C42960FD5B00D2F583 /* DLObjCStubBuilder.m in Sources */ = {isa = PBXBuildFile; fileRef = E970D29E291C1CEB0082AD77 /* DLObjCStubBuilder.m */; };
 		E9A3C4C52960FD5B00D2F583 /* DLObjectiveCMethod.m in Sources */ = {isa = PBXBuildFile; fileRef = E9B9486B277193E2000D52A2 /* DLObjectiveCMethod.m */; };
@@ -117,6 +118,7 @@
 		E970D29D291C1CEB0082AD77 /* DLObjCStubBuilder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DLObjCStubBuilder.h; sourceTree = "<group>"; };
 		E970D29E291C1CEB0082AD77 /* DLObjCStubBuilder.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DLObjCStubBuilder.m; sourceTree = "<group>"; };
 		E976C5FE28E1197100C972AF /* SwiftSymbolTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SwiftSymbolTest.m; sourceTree = "<group>"; };
+		E9A3C4F12AF0000100D2F583 /* LibraryParserTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LibraryParserTest.m; sourceTree = "<group>"; };
 		E976C60928E11CAC00C972AF /* darling-stub-gen-test.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "darling-stub-gen-test.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		E9A3C4D529634D7A00D2F583 /* DLCSymbols.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DLCSymbols.h; sourceTree = "<group>"; };
 		E9A3C4D629634D7A00D2F583 /* DLCSymbols.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DLCSymbols.m; sourceTree = "<group>"; };
@@ -252,6 +254,7 @@
 			children = (
 				E970D28A29185A5D0082AD77 /* ObjectiveCSymbolTest.m */,
 				E976C5FE28E1197100C972AF /* SwiftSymbolTest.m */,
+				E9A3C4F12AF0000100D2F583 /* LibraryParserTest.m */,
 			);
 			path = test;
 			sourceTree = "<group>";
@@ -493,6 +496,7 @@
 				E9A3C4DD29634E8D00D2F583 /* DLCFunction.m in Sources */,
 				E970D28B29185A5D0082AD77 /* ObjectiveCSymbolTest.m in Sources */,
 				E976C61028E11CBE00C972AF /* SwiftSymbolTest.m in Sources */,
+				E9A3C4F22AF0000100D2F583 /* LibraryParserTest.m in Sources */,
 				E9A3C4E1296373CE00D2F583 /* DLCVariable.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
